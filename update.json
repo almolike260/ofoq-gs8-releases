@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "3.4.0-ofoq",
-  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v3.4.0.apk",
-  "changelog": "أفق GS8 v3.4.0: التصميم اللؤلؤي الأبيض المشرق (Pearl Daylight) كوضع افتراضي مع 4 ألوان نهارية راقية (سماوي ملكي، زمردي نقي، ذهبي لؤلؤي، بنفسجي ملكي) + تفعيل التحديث التلقائي المباشر عند تشغيل السيارة (OTA عبر GitHub Releases) بدون حاجة للابتوب أو كابل مستقبلاً."
+  "versionCode": 13,
+  "versionName": "3.5.0-ofoq",
+  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v3.5.0.apk",
+  "changelog": "أفق GS8 v3.5.0: عمود السائق الجديد المستوحى من تسلا على جانب الخريطة بمجسّم GS8 متحرّك لحظياً ومؤشر القير (P / R / N / D) يتفاعل فور تحريك العصا — مسارات طريق متحركة وأضواء أمامية في D، خطوط توجيه وأضواء خلفية في R، موقف فاخر في P، وتنبيهات فورية للفرامل والأبواب المفتوحة + سرعة استجابة CAN أعلى بـ 4 أضعاف."
 }
