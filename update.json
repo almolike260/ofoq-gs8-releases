@@ -1,9 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "6.1.1-ofoq",
-  "apkUrl": "https://github.com/almolike260/ofoq-gs8-releases/releases/download/v6.1.1/OfoqGS8-v6.1.1.apk",
-  "sha256": "b151d247824253f0c245e6c1c42398c61511d60a170e2653f81734738f1fd8e5",
-  "sizeBytes": 283609,
-  "mandatory": false,
-  "releaseNotes": "أفق GS8 v6.1.1 — إصلاح زر الركن الآلي (استدعاء إشارة YFTech APA/SVM الأصلية بدل تشغيل تطبيق AVM مباشرة مما يزيل خطأ Failed to initialize AVM)."
+  "versionCode": 31,
+  "versionName": "6.3.2-ofoq",
+  "apkUrl": "https://github.com/almolike260/ofoq-gs8-releases/releases/download/v6.3.2/OfoqGS8-v6.3.2.apk",
+  "changelog": "تحديث أفق GS8 v6.3.2: توزيع ارتفاع البطاقة الجانبية بالتساوي لإلغاء الفراغ السفلي، إضافة شريط تقدم حي لأوقات الصلاة يتعبأ تلقائياً حسب المتبقي للأذان، وتكبير أيقونات الواي فاي والبلوتوث ومؤشرات البنزين والمدى والحرارة ونمط القيادة في الشريط العلوي لوضوح ممتاز على شاشة 14.6 بوصة."
 }
