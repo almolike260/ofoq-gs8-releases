@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "6.4.4-ofoq",
-  "apkUrl": "https://github.com/almolike260/ofoq-gs8-releases/releases/download/v6.4.4/OfoqGS8-v6.4.4.apk",
-  "releaseNotes": "تحديث أفق GS8 v6.4.4 الشامل: مسجّل وفاحص جميع إشارات الـ CAN (~1569 إشارة) لمدة 60 ثانية مع الحفظ المباشر في فلاشة USB ونسخة احتياطية في Download، بطاقات تسارع 0-100 كم/س وحالة الشاشة والرادار والحزام والبطارية بعتبتين داخل نافذة السيارة، حفظ الوقود والمدى بعد الإطفاء، وزر فحص USB مباشر داخل نافذة السيارة أو بالضغط المطوّل على الساعة."
+  "versionCode": 38,
+  "versionName": "6.4.6-ofoq",
+  "apkUrl": "https://github.com/almolike260/ofoq-gs8-releases/releases/download/v6.4.6/OfoqGS8-v6.4.6.apk",
+  "releaseNotes": "تحديث أفق GS8 v6.4.6: قصر تنبيه ربط الحزام على السائق والراكب الأمامي فقط (عند سرعة 15 كم/س فأعلى) وإلغاء تنبيه المقاعد الخلفية بالكامل، بالإضافة إلى إصلاح نظام التكييف الكامل عبر yfcarservice."
 }
