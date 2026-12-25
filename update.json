@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "6.4.6-ofoq",
-  "apkUrl": "https://github.com/almolike260/ofoq-gs8-releases/releases/download/v6.4.6/OfoqGS8-v6.4.6.apk",
-  "releaseNotes": "تحديث أفق GS8 v6.4.6: قصر تنبيه ربط الحزام على السائق والراكب الأمامي فقط (عند سرعة 15 كم/س فأعلى) وإلغاء تنبيه المقاعد الخلفية بالكامل، بالإضافة إلى إصلاح نظام التكييف الكامل عبر yfcarservice."
+  "versionCode": 39,
+  "versionName": "6.4.7-ofoq",
+  "apkUrl": "https://github.com/almolike260/ofoq-gs8-releases/releases/download/v6.4.7/OfoqGS8-v6.4.7.apk",
+  "releaseNotes": "تحديث أفق GS8 v6.4.7 لإصلاح الخلل الحقيقي في قراءة وتشغيل المكيف: اكتشاف أن POWER_STATE و POWER_BUTTON_STATE معطّلتان (-1) في سوفتوير GS8 مما كان يعيد المكيف إلى OFF كل ثانية، واستبدالهما بقراءة حالة التشغيل من سرعة المروحة الحقيقية (getWindSpeed) وأمر التشغيل/الإطفاء الحقيقي (setOnOffByVrState + performOffButtonClick)، مع ربط قفل المكيف الخلفي بالهاردوير (setRearACFreezenStateEnabled)."
 }
