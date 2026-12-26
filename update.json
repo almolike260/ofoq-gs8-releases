@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "6.9.3-ofoq",
-  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v6.9.3.apk",
-  "sha256": "c5465b73bc145b7619b2908ac53cd9a0c14390e79fcd115fbaddc4fb37e2dd9e",
-  "sizeBytes": 2631264,
-  "releaseNotes": "تحديث أفق GS8 v6.9.3 (Build 52): تحريك مجسم سيارتك GS8 بحرية ودقة حقيقية داخل المسار حسب موقعك الفعلي بين الخطوط (CAN 1396) بمقياس الإطارات الحقيقي، مع انسيابية انتقال عند عبور خط المسار وميلان توجيه واقعي."
+  "versionCode": 53,
+  "versionName": "7.0.0-ofoq",
+  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v7.0.0.apk",
+  "sha256": "2fc7a217a1f151eaf7f5bffeba56b494c2a4e9f9758b79664ea86994eb547a00",
+  "sizeBytes": 2254432,
+  "releaseNotes": "الإصدار الرئيسي أفق GS8 v7.0.0 (Build 53): بيئة القيادة بأسلوب Tesla النظيف وطابع الفجر الهادئ (بأفق متماثل 100% بلا أي هالة جانبية)، مجسم GS8 اللؤلؤي الجديد Ultra-HD بحجم متناسق (75%) وتظليل ليلي طبيعي وسكن خلفي، مسارات حقيقية مطابقة للشارع الفعلي (تظهر الموجودة فقط وتنزلق بسلاسة عند تغيير الحارة بمنظور ثلاثي الأبعاد متناقص)، وفرشة أنوار LED أمامية موحدة وواقعية."
 }
