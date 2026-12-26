@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "6.9.1-ofoq",
-  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v6.9.1.apk",
-  "sha256": "bd5c90546997617c29c6cdc7d6cdb6f6be02fb02a4ba0d246083bd181666a832",
-  "sizeBytes": 2627168,
-  "releaseNotes": "تحديث أفق GS8 v6.9.1 (Build 50): تصحيح أرقام فئات المركبات على رادار GS8 2025 بحيث تظهر الشاحنة شاحنة (ObjClass 3/4) والدراجة دراجة (ObjClass 2/5/6) والسيارة سيارة (ObjClass 1)."
+  "versionCode": 51,
+  "versionName": "6.9.2-ofoq",
+  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v6.9.2.apk",
+  "sha256": "4d54f5ed54cc0dc3e6fa2202a7ab9f309f22857f3e78acc2c863755f5219fa78",
+  "sizeBytes": 2631264,
+  "releaseNotes": "تحديث أفق GS8 v6.9.2 (Build 51): إعادة توليد مجسمات الشاحنة والدراجة الجانبية بنفس زاوية الكاميرا العلوية الخلفية المتجهة للأمام تمامًا مثل سيارتك، ضبط توسيط المركبات داخل حدود المسار الجانبي والمسار الثاني بدون ملامسة الخطوط، وتنعيم حواف حزمة النور الأمامي الليلي بتلاشي ناعم."
 }
