@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "6.9.2-ofoq",
-  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v6.9.2.apk",
-  "sha256": "4d54f5ed54cc0dc3e6fa2202a7ab9f309f22857f3e78acc2c863755f5219fa78",
+  "versionCode": 52,
+  "versionName": "6.9.3-ofoq",
+  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v6.9.3.apk",
+  "sha256": "c5465b73bc145b7619b2908ac53cd9a0c14390e79fcd115fbaddc4fb37e2dd9e",
   "sizeBytes": 2631264,
-  "releaseNotes": "تحديث أفق GS8 v6.9.2 (Build 51): إعادة توليد مجسمات الشاحنة والدراجة الجانبية بنفس زاوية الكاميرا العلوية الخلفية المتجهة للأمام تمامًا مثل سيارتك، ضبط توسيط المركبات داخل حدود المسار الجانبي والمسار الثاني بدون ملامسة الخطوط، وتنعيم حواف حزمة النور الأمامي الليلي بتلاشي ناعم."
+  "releaseNotes": "تحديث أفق GS8 v6.9.3 (Build 52): تحريك مجسم سيارتك GS8 بحرية ودقة حقيقية داخل المسار حسب موقعك الفعلي بين الخطوط (CAN 1396) بمقياس الإطارات الحقيقي، مع انسيابية انتقال عند عبور خط المسار وميلان توجيه واقعي."
 }
