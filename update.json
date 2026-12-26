@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "6.8.1-ofoq",
-  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v6.8.1.apk",
-  "sha256": "61add2d4c1cb37dafbe66b8e7e9de43b6e278a38b6b07146192b2394124beccb",
-  "sizeBytes": 2487544,
-  "releaseNotes": "تحديث أفق GS8 v6.8.1 (Build 48): تصحيح اتجاه اليمين واليسار للسيارات الجانبية القادمة من الرادار (تحويل نظام ISO 8855 إلى اتجاه الشاشة الصحيح) بحيث تظهر السيارة القادمة من اليمين في اليمين واليسار في اليسار بدقة."
+  "versionCode": 49,
+  "versionName": "6.9.0-ofoq",
+  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v6.9.0.apk",
+  "sha256": "834d12b85303351ec72db88e1c88a14f1df676b01d7604f351c2b8ca42eb531d",
+  "sizeBytes": 2627168,
+  "releaseNotes": "تحديث أفق GS8 v6.9.0 (Build 49): توسيط السيارات الجانبية بدقة داخل المسار المجاور حسب موقعها الفعلي بدل خط المسار، منطق تنبيه ثلاثي ذكي عند الإشارة (أحمر للنقطة العمياء/القريب ≤18م، أصفر للسيارة البعيدة في المسار 18–58م، أخضر للخالي)، وتصنيف نوع المركبات حيًا من كاميرا الرادار (سيارة / شاحنة / دراجة نارية) بمجسمات استوديو شفافة مطابقة."
 }
