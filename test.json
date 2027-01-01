@@ -1,8 +1,8 @@
 {
-  "versionCode": 76,
-  "versionName": "9.7.0-ofoq",
-  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/claude/inspiring-keller-jd7xcs/OfoqGS8-v9.7.0.apk",
-  "sha256": "064683be159e9cb1ede80e71d1453f5fe691db53dca5d72b7426e4ab1b4ec8da",
-  "sizeBytes": 14649272,
-  "releaseNotes": "نسخة تجربة 9.7.0 (Build 76):\n• وضع القيادة D الجديد ثلاثي الأبعاد.\n• استجابة أسرع لحالة السيارة.\n• تقرير السيارة في الإعدادات.\n• حماية أوامر الحركة وربط الجوال.\nثبّتها والسيارة واقفة في P."
+  "versionCode": 77,
+  "versionName": "9.7.1-ofoq",
+  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/claude/inspiring-keller-jd7xcs/OfoqGS8-v9.7.1.apk",
+  "sha256": "dea5057b05de5cd80a168e0bd43f6d64c28ba036beeeb1b5704b30b9d8a1652a",
+  "sizeBytes": 14653368,
+  "releaseNotes": "نسخة تجربة 9.7.1 (Build 77):\n• إصلاح ظهور الشارع أسود في وضع القيادة D.\n• الطريق ينحني مع دوران السيارة الفعلي.\n• تقرير السيارة يُفتح على الجوال برمز QR.\nثبّتها والسيارة واقفة في P."
 }
