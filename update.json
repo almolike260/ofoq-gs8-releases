@@ -1,8 +1,8 @@
 {
-  "versionCode": 85,
-  "versionName": "10.1.0-ofoq",
-  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v10.1.0.apk",
-  "sha256": "4270ca4f63dc389d419d6b0997166560080915eacd6ba6d091a399527616ca6a",
-  "sizeBytes": 3548363,
-  "releaseNotes": "تحديث أفق GS8 v10.1.0 (Build 85):\n• رفيق الطريق: الرحلة وتكلفة الوقود، الاستراحة بمنبه، موقع السيارة، الصيانة، صحة السيارة، البر.\n• تبريد سريع، وتذكير بالراحة، وتنبيه «السيارة الأمامية تحركت».\n• الشاشة الليلية تغطي كل شيء والخروج منها بلمسة.\n• ترتيب منطقي لقوائم السيارة والإعدادات.\nثبّت التحديث والسيارة واقفة في P."
+  "versionCode": 86,
+  "versionName": "10.1.1-ofoq",
+  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v10.1.1.apk",
+  "sha256": "0f80f7e6cc3a79edb4c2d1515c60a249ff0aec5e5ee764991fced694311065e0",
+  "sizeBytes": 3552459,
+  "releaseNotes": "• فيديو المتصفح ويوتيوب لا يتوقف وحده بعد بدء التشغيل\n• مشهد القيادة يملأ الشاشة بعد العودة من شاشة أخرى"
 }
