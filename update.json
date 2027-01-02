@@ -1,8 +1,8 @@
 {
-  "versionCode": 83,
-  "versionName": "10.0.4-ofoq",
-  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v10.0.4.apk",
-  "sha256": "5c267fedc34eb825035fadbfb26aa03d6e6b90f96df22be9dbd521ef9b3914b1",
-  "sizeBytes": 5101708,
-  "releaseNotes": "تحديث أفق GS8 v10.0.4 (Build 83):\n• شريط التكييف يبقى فوق CarPlay في كل مرة تفتحه.\n• الشريط يختفي في R حتى لا يغطي كاميرا الرجوع.\n• خدمة إمكانية الوصول تعرف الآن اسم التطبيق الظاهر على الشاشة فقط، لتمييز CarPlay.\nثبّت التحديث والسيارة واقفة في P."
+  "versionCode": 84,
+  "versionName": "10.0.5-ofoq",
+  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v10.0.5.apk",
+  "sha256": "1f2488855f99fec22bb9f33050addd41f7f847ba44754624a51d246bfdbe3f17",
+  "sizeBytes": 3519691,
+  "releaseNotes": "تحديث أفق GS8 v10.0.5 (Build 84):\n• خطوط المسار في وضع القيادة تظهر فقط حين تراها كاميرا السيارة.\n• صورة أوضح: الدقة لا تنخفض إلا عند بطء مستمر.\n• حذف مشهد القيادة القديم ومشهد N القديم، وحجم التطبيق أصغر.\nثبّت التحديث والسيارة واقفة في P."
 }
