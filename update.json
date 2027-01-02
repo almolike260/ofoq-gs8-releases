@@ -1,8 +1,8 @@
 {
-  "versionCode": 81,
-  "versionName": "10.0.2-ofoq",
-  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v10.0.2.apk",
-  "sha256": "29ac66150aa7e6516461f82bb1886cdf2f7cdc3d080fc8ffac101e566617cb49",
+  "versionCode": 82,
+  "versionName": "10.0.3-ofoq",
+  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v10.0.3.apk",
+  "sha256": "43e1832f41b68cf64da3b2683470c54d764bdf4cddc4517b81da524b45a63e0a",
   "sizeBytes": 5101708,
-  "releaseNotes": "تحديث أفق GS8 v10.0.2 (Build 81):\n• تحسين ظهور شريط التكييف فوق CarPlay. إن لم يظهر: الإعدادات ← شريط التكييف ← تفعيل الظهور فوق CarPlay.\n• إصلاح تكرار صوت الأذان.\n• حرارة الجو مقابل الساعة حسب موقع السيارة عند الاتصال بالإنترنت.\n• حرارة المحرك بالدرجة المئوية كما ترسلها السيارة.\nثبّت التحديث والسيارة واقفة في P."
+  "releaseNotes": "تحديث أفق GS8 v10.0.3 (Build 82):\n• إصلاح تعليق شريط التكييف وعدم ظهوره فوق CarPlay والتطبيقات الأخرى بعد إعادة تفعيل الإذن.\n\nومن 10.0.2: إصلاح تكرار صوت الأذان، وحرارة الجو مقابل الساعة حسب موقع السيارة.\nثبّت التحديث والسيارة واقفة في P."
 }
