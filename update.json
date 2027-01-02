@@ -1,8 +1,8 @@
 {
-  "versionCode": 84,
-  "versionName": "10.0.5-ofoq",
-  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v10.0.5.apk",
-  "sha256": "1f2488855f99fec22bb9f33050addd41f7f847ba44754624a51d246bfdbe3f17",
-  "sizeBytes": 3519691,
-  "releaseNotes": "تحديث أفق GS8 v10.0.5 (Build 84):\n• خطوط المسار في وضع القيادة تظهر فقط حين تراها كاميرا السيارة.\n• صورة أوضح: الدقة لا تنخفض إلا عند بطء مستمر.\n• حذف مشهد القيادة القديم ومشهد N القديم، وحجم التطبيق أصغر.\nثبّت التحديث والسيارة واقفة في P."
+  "versionCode": 85,
+  "versionName": "10.1.0-ofoq",
+  "apkUrl": "https://raw.githubusercontent.com/almolike260/ofoq-gs8-releases/main/OfoqGS8-v10.1.0.apk",
+  "sha256": "4270ca4f63dc389d419d6b0997166560080915eacd6ba6d091a399527616ca6a",
+  "sizeBytes": 3548363,
+  "releaseNotes": "تحديث أفق GS8 v10.1.0 (Build 85):\n• رفيق الطريق: الرحلة وتكلفة الوقود، الاستراحة بمنبه، موقع السيارة، الصيانة، صحة السيارة، البر.\n• تبريد سريع، وتذكير بالراحة، وتنبيه «السيارة الأمامية تحركت».\n• الشاشة الليلية تغطي كل شيء والخروج منها بلمسة.\n• ترتيب منطقي لقوائم السيارة والإعدادات.\nثبّت التحديث والسيارة واقفة في P."
 }
